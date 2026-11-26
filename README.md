@@ -1,6 +1,6 @@
 # McHyzPanel
 
-一个跑在 Linux 上的 Minecraft Java 版服务器管理面板，用一个网页统一管理多台服务端。当前版本：**v0.4.7**。
+一个 **Linux 零代码 Minecraft Java 版服务器管理面板**，用一个网页统一管理多台服务端，不用写脚本也能完成开服、配置和运维。当前版本：**v0.4.7**。
 
 ## 它能做什么
 
@@ -67,6 +67,36 @@ McHyzPanel 是常驻运行的 Web 面板，用来替代“开一堆终端窗口�
 
 ![面板设置](src/04-settings.png)
 
+控制台标签页中的配置与运维界面：
+
+**服务端配置（图形化）与启动脚本预览**
+
+![服务端配置](src/05-config-graphical.png)
+
+**server.properties 原始高级编辑**
+
+![原始配置](src/06-config-raw.png)
+
+**启动配置（图形化）**
+
+![启动配置](src/07-launch-config.png)
+
+**启动脚本预览 start.sh**
+
+![启动脚本](src/08-start-script.png)
+
+**TPS / MSPT 采样曲线**
+
+![采样曲线](src/09-sampling-chart.png)
+
+**实例文件管理**
+
+![实例文件管理](src/10-files.png)
+
+**启动器诊断**
+
+![启动器诊断](src/11-diagnostics.png)
+
 ## 下载与运行
 
 编译成品在 [Releases](https://github.com/rogergzl/McHyzPanel-Showcase/releases/latest) 中，当前提供 Linux amd64 单文件。
@@ -84,7 +114,7 @@ chmod +x mchyzpanel-v0.4.7-linux-amd64
 ./mchyzpanel-v0.4.7-linux-amd64 -root . -config config.json
 ```
 
-浏览器打开 `http://<服务器IP>:18088`，首次登录后请立即修改默认账号密码。
+浏览器打开 `http://<服务器IP>:18088`，使用默认账号 `admin`、默认密码 `admin` 登录，首次登录后请立即修改账号密码。
 
 常用参数：
 
